@@ -6,7 +6,7 @@
 }
 
 body {
-    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    background-color: rgb(55, 106, 140);
     height: 100vh;
     display: flex;
     flex-direction: column;
